@@ -1,0 +1,125 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* App Container */
+.app-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Header */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1976d2;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 40px;
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+form input, form select, form button {
+  flex: 1 1 200px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+form button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  cursor: pointer;
+  flex: 1 1 100%;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #115293;
+}
+
+/* Appointment List */
+.appointment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.appointment-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f1f8ff;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.appointment-item:hover {
+  background-color: #d0e4ff;
+}
+
+.appointment-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Buttons */
+.appointment-item button {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.delete-btn {
+  background-color: #e53935;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #ab000d;
+}
+
+.edit-btn {
+  background-color: #ffb300;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #c68400;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+}
